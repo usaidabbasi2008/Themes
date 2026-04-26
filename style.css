@@ -7,7 +7,7 @@ nav{
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    
+color: rgb(255, 254, 254);
     background: linear-gradient(90deg, #262b71, #250545);
     box-shadow: 0px 0px 10px 0px #000000;
     
@@ -25,5 +25,17 @@ ul{
 .bg{
    background: linear-gradient(90deg, #262b71, #250545);
    background: linear-gradient(90deg, #231a70, #291847);
-   color: rgb(0, 0, 0)  ;   
+   color: rgb(255, 254, 254)  ;   
+}
+
+.click{
+    position: fixed;
+
+    right: 10px;
+    background-color: #250545;
+    color: rgb(255, 254, 254);
+    padding: 10px 15px;
+    border-radius: 5px 15px;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 0px #000000;
 }
